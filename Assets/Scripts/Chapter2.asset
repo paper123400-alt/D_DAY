@@ -1,0 +1,836 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40f59cc403b2c684d9ed60a8bb9ccf97, type: 3}
+  m_Name: Chapter2
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uC548\uB155~ \uB2E4\uC2DC \uBCF4\uB2C8 \uBC18\uAC11\uB124"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: FadeIn
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 1
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uCC98\uC74C\uC5D4 \uB204\uAD70\uAC00 \uD588\uB354\uB2C8 \uB108\uC600\uAD6C\uB098?
+      \uB364\uBC99\uB300\uB294\uAC74 \uC5EC\uC804\uD558\uB124 \uC55E\uAE38 \uC870\uC2EC\uD788
+      \uBCF4\uACE0 \uB2E4\uB2C8\uB77C\uAD6C~"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: shake_L
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uADF8\uAC74... \uD654\uBD84\uC774 \uB5A8\uC5B4\uC9C0\uB824 \uD558\uAE38\uB798..
+      \uADF8\uB9AC\uACE0 \uBA3C\uC800 \uBD80\uB52B\uD78C\uAC74 \uB108\uC796\uC544..!"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uD5E4\uC5D0~? \uC9C0\uAE08 \uB098\uD55C\uD14C \uD654\uB0B4\uB294\uAC70\uC57C?~
+      \uB204\uAC00 \uC11C\uC5F4\uC774 \uC704\uC778\uC9C0 \uB2E4\uC2DC \uD55C\uBC88
+      \uBCF4\uC5EC\uC918\uC57C \uD560\uAE4C\uB098.."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "...\uBBF8\uC548"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uC73C\uC774\uAD6C.. \uC0AC\uB0B4\uC790\uC2DD\uC774 \uCAC4\uC544\uAC00\uC9C0\uACE4.."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "..\uCAC4\uC740\uAC74.. \uC544\uB2C8\uC57C..!"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uAE40\uC544\uB9BC\uC740 \uC605\uC740 \uBBF8\uC18C\uB97C \uC9C0\uC5C8\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 0.8018868, g: 0.8018868, b: 0.8018868, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uADF8\uB9AC\uACE4 \uAD50\uC2E4 \uBC16\uC73C\uB85C \uB098\uAC14\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 0.8018868, g: 0.8018868, b: 0.8018868, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uADF8\uB807\uAC8C \uC26C\uB294\uC2DC\uAC04\uC774 \uB05D\uB098\uACE0
+      \uBC18 \uCE5C\uAD6C\uB4E4\uC740 \uC804\uBD80 \uBC18\uC5D0 \uBAA8\uC778\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 0.8018868, g: 0.8018868, b: 0.8018868, a: 1}
+    bgTrigger: 
+    chrTrigger: FadeOut
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uC624\uB298\uC740 \uAC04\uB2E8\uD55C \uD559\uAD50 \uC18C\uAC1C\uC640
+      \uB3D9\uC544\uB9AC\uB97C \uC120\uD0DD \uD560 \uC218 \uC788\uB294 \uC2DC\uAC04\uC774
+      \uC8FC\uC5B4\uC9C4\uB2E4. "
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 0}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 0.8018868, g: 0.8018868, b: 0.8018868, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "(\uD760.. \uB531\uD788 \uB4E4\uC5B4\uAC00\uACE0 \uC2F6\uC740 \uB3D9\uC544\uB9AC\uAC00
+      \uC5C6\uB124..)"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 0}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uADF8\uB54C \uBA40\uB9AC\uC11C \uAE40\uC544\uB9BC\uC774 \uB2E4\uAC00\uC628\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 0}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 0.7509433, g: 0.7509433, b: 0.7509433, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uC5B4\uC774~ \uCAC4\uBCF4~ \uC5EC\uAE30\uC11C \uBB50\uD558\uACE0\uC788\uB0D0?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: shake_L
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uAE40\uC544\uB9BC\uC740 \uC8FC\uC778\uACF5\uC744 \uD1A1\uD1A1 \uAC74\uB4DC\uB9AC\uBA70
+      \uB9D0\uD588\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 0.7735849, g: 0.7735849, b: 0.7735849, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uC560\uC368 \uBB34\uC2DC\uD588\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 0.7735849, g: 0.7735849, b: 0.7735849, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uD558\uC544-?! \uC9C0\uAE08 \uBB34\uC2DC\uD558\uB294\uAC70\uB0D0?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 8ffd5b372a912f0418a2ddb895ea6ebd, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uC5B4\uCA54 \uC218 \uC5C6\uB2E4\uB294 \uB4EF\uC774 \uB300\uB2F5\uD588\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 8ffd5b372a912f0418a2ddb895ea6ebd, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 0.7830189, g: 0.7830189, b: 0.7830189, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC5B4..\uC5B4? \uC65C?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 8ffd5b372a912f0418a2ddb895ea6ebd, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uC65C \uBC29\uAE08 \uBCF8 \uCC99\uC774\uB0D0 \uC544\uAE4C \uB108\uAC00
+      \uB098 \uBB34\uC2DC\uD55C\uAC70 \uBD24\uAC70\uB4E0-?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 8ffd5b372a912f0418a2ddb895ea6ebd, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: ...
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 8ffd5b372a912f0418a2ddb895ea6ebd, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uC544\uBB34\uD2BC \uADF8\uB798\uC11C \uC9C0\uAE08 \uBB50\uD558\uACE0
+      \uC788\uC5C8\uB0D0?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uB3D9\uC544\uB9AC \uB458\uB7EC\uBCF4\uACE0 \uC788\uC5C8\uC5B4"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uD760.. \uB10C \uB4E4\uC5B4\uAC00\uACE0 \uC2F6\uC740 \uB3D9\uC544\uB9AC
+      \uC788\uC5B4?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uAE00\uC384.. \uB531\uD788 \uC5C6\uC5B4\uC11C \uB458\uB7EC\uBCF4\uB294
+      \uC911\uC774\uC57C"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: ' '
+    dialogue: "\uADF8 \uB54C \uB4A4\uC5D0\uC11C \uB204\uAD70\uAC00\uAC00 \uB098\uD0C0\uB0AC\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 0.9056604, g: 0.9056604, b: 0.9056604, a: 1}
+    bgTrigger: 
+    chrTrigger: FadeOut
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: ???
+    dialogue: "\uC548\uB155 \uC598\uB4E4\uC544~"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: FadeIn
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: ???
+    dialogue: "\uB3D9\uC544\uB9AC \uB458\uB7EC\uBCF4\uACE0 \uC788\uC5C8\uB2C8?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC557.. \uB204.. \uB204\uAD6C\uC138\uC694?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: ???
+    dialogue: "\uC544\uCC28\uCC28.. \uC790\uAE30\uC18C\uAC1C\uB97C \uBA3C\uC800 \uD574\uC57C\uACA0\uAD6C\uB098~
+      \uD5E4\uD5E4.."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 3fda9d64c2afb1d4d9a4602bc7963b67, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: shake_D
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uCD5C\uC5F0\uC8FC"
+    dialogue: "\uB9CC\uB098\uC11C \uBC18\uAC00\uC6CC \uB09C \uC774 \uD559\uAD50 2\uD559\uB144
+      \uBC29\uC1A1\uBD80 \uC18C\uC18D \uCD5C\uC5F0\uC8FC \uB77C\uACE0 \uD574~"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uBC29\uC1A1\uBD80..?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uCD5C\uC5F0\uC8FC"
+    dialogue: "\uC751~! \uB9DE\uC544 \uBC29\uC1A1\uBD80\uC57C~"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 3fda9d64c2afb1d4d9a4602bc7963b67, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: shake_D
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uCD5C\uC5F0\uC8FC"
+    dialogue: "\uD639\uC2DC \uAD1C\uCC2E\uB2E4\uBA74 \uBC29\uC1A1\uBD80\uC5D0 \uB4E4\uC5B4\uC640\uBCF4\uC9C0
+      \uC54A\uC744\uB798~?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC5B4.. \uC74C.."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uCD5C\uC5F0\uC8FC"
+    dialogue: "\uACE0\uBBFC \uB418\uBA74 \uC0DD\uAC01\uD560 \uC2DC\uAC04\uC744 \uC904\uAE4C?"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC544.. \uB135 \uADF8\uB7EC\uBA74 \uAC10\uC0AC\uD558\uC8E0"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uCD5C\uC5F0\uC8FC"
+    dialogue: "\uC74C.. \uADF8\uB7EC\uBA74 \uC810\uC2EC\uC2DC\uAC04\uAE4C\uC9C0 \uACB0\uC815
+      \uD574\uC11C \uC54C\uB824\uC918~"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 0.6719017, b: 0, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC544 \uB135 \uC54C\uACA0\uC2B5\uB2C8\uB2E4"
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uADF8\uB807\uAC8C \uAD50\uC2E4\uB85C \uB3CC\uC544\uAC14\uB2E4."
+    background: {fileID: -2193812389454439558, guid: e092dc910484ac14bac237c76bf9c34c, type: 3}
+    character: {fileID: 21300000, guid: 88b3763af7f2e164f804be91b517be46, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 0.8113208, g: 0.8113208, b: 0.8113208, a: 1}
+    bgTrigger: 
+    chrTrigger: FadeOut
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uADF8\uB807\uAC8C \uC810\uC2EC\uC2DC\uAC04\uC774 \uB05D\uB09C \uB4A4
+      \uAE40\uC544\uB9BC\uC774 \uB2E4\uAC00\uC654\uB2E4."
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 0}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 0.7830189, g: 0.7830189, b: 0.7830189, a: 1}
+    bgTrigger: Fade
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uBC29\uC1A1\uBD80\uC5D0 \uB4E4\uC5B4\uAC08\uAC70\uC57C?"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: FadeIn
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC74C.. \uB531\uD788 \uB4E4\uC5B4\uAC00\uACE0 \uC2F6\uC740 \uB3D9\uC544\uB9AC\uB3C4
+      \uC5C6\uC5C8\uACE0 \uC544\uAE4C \uB9CC\uB0AC\uB358 \uC120\uBC30\uB2D8\uB3C4
+      \uC88B\uC544\uBCF4\uC774\uC154\uC11C.."
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uB09C \uB4E4\uC5B4\uAC00\uBA74 \uC88B\uC744\uAC83 \uAC19\uC740\uB370?"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uC5B4\uB5A4.. \uBD80\uBD84\uC774 \uC88B\uC740\uB370..?"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: f2defe3b4b3aec843b355ad51fb6f4fe, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC74C.. \uADF8\uB0E5 \uBB54\uAC00 \uCE5C\uC808 \uD558\uC2E0\uAC83
+      \uAC19\uACE0..."
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: f2defe3b4b3aec843b355ad51fb6f4fe, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uADF8\uB9AC\uACE0.. \uC5B4..\uC5BC\uAD74?"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: f2defe3b4b3aec843b355ad51fb6f4fe, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: .....
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: 8ffd5b372a912f0418a2ddb895ea6ebd, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uC369 \uB0B4\uD0A4\uC9C4 \uC54A\uC9C0\uB9CC.. \uB108\uAC00 \uB4E4\uC5B4\uAC04\uB2E4\uACE0
+      \uD558\uB2C8.. \uC77C\uB2E8\uC740 \uB098\uB3C4 \uB4E4\uC5B4\uAC08\uAC8C"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: f2defe3b4b3aec843b355ad51fb6f4fe, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "(\uC74C \uBB54\uAC00 \uC911\uAC04\uC5D0 \uD55C\uBC88 \uD45C\uC815\uC774
+      \uC548\uC88B\uC544\uC9C4\uAC83 \uAC19\uC740\uB370..)"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: f2defe3b4b3aec843b355ad51fb6f4fe, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: Out
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: '[player]'
+    dialogue: "\uC544.. \uC751.. \uADF8\uB798 \uC88B\uB124 \uADF8\uB7FC \uC544\uAE4C
+      \uADF8 \uC120\uBC30\uD55C\uD14C \uAC19\uC774 \uAC08\uAE4C?"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: f2defe3b4b3aec843b355ad51fb6f4fe, type: 3}
+    NameColor: {r: 1, g: 1, b: 1, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: 
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: "\uAE40\uC544\uB9BC"
+    dialogue: "\uADF8\uB798"
+    background: {fileID: 694921892949754058, guid: 15f5a4b1cbb974742950b4a278aa79ef, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 1, g: 1, b: 1, a: 1}
+    bgTrigger: 
+    chrTrigger: In
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}
+  - speaker: 
+    dialogue: "\uADF8\uB807\uAC8C \uC5F0\uC8FC\uC120\uBC30\uB97C \uB9CC\uB098\uB7EC
+      \uAC14\uB2E4."
+    background: {fileID: -4686374239624597740, guid: 6c458361fb3f0c04992a0fd625afb40a, type: 3}
+    character: {fileID: 21300000, guid: ea08ab7d2a5555644baf6282805ef3fb, type: 3}
+    NameColor: {r: 1, g: 0.7372549, b: 0.7372549, a: 1}
+    dialogColor: {r: 0.7830189, g: 0.7830189, b: 0.7830189, a: 1}
+    bgTrigger: Fade
+    chrTrigger: FadeOut
+    panelTrigger: 
+    bloom: 0
+    panel: 0
+    audio_ON: 0
+    audio_OFF: 0
+    BGM: {fileID: 0}
+    SFX: {fileID: 0}

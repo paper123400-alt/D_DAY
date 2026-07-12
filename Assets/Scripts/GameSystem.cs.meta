@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 363cb3675e550b443b9bf92a336e227c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dialogueData: {instanceID: 0}
+  - plrNameinput: {instanceID: 0}
+  - nameText: {instanceID: 0}
+  - dialogText: {instanceID: 0}
+  - panel: {instanceID: 0}
+  - glow: {instanceID: 0}
+  - backgroundImage: {instanceID: 0}
+  - chrImage: {instanceID: 0}
+  - bganimator: {instanceID: 0}
+  - chranimator: {instanceID: 0}
+  - NameSettingFrame: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
